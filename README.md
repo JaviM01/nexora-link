@@ -11,6 +11,7 @@ Share a folder from your Windows PC with [Muse](https://muse.ai), Meta's AI agen
 ![Nexora Link](link-en.png)
 
 - **The whole folder at once,** subfolders included.
+- **You choose what to share:** untick any file you don't want downloaded.
 - **Only what's new:** save more files in the folder, tell Muse "get the new ones", and it skips what it already has.
 - **Picks up where it left off** if the download is interrupted.
 - **Files still being saved wait** until they're finished.
@@ -51,6 +52,7 @@ Comparte una carpeta de tu PC con [Muse](https://muse.ai), el agente de IA de Me
 ![Nexora Link](link-es.png)
 
 - **La carpeta entera de una vez,** con sus subcarpetas.
+- **Tú eliges qué se comparte:** desmarca los archivos que no quieras que se descarguen.
 - **Solo lo nuevo:** guarda más archivos en la carpeta, dile a Muse «baja los nuevos» y se salta los que ya tiene.
 - **Sigue donde estaba** si la descarga se corta.
 - **Los archivos a medio guardar esperan** hasta estar terminados.
